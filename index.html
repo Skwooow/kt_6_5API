@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>AJAX / WebSocket / SSE Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Кт 6. Fetch, WebSocket, SSE</h1>
+
+  <div class="controls">
+    <button id="loadUsers">Загрузить пользователей</button>
+    <button id="loadPosts">Загрузить посты</button>
+  </div>
+
+  <div id="dataContainer"></div>
+
+  <div class="chat">
+    <h2>Чат (WebSocket)</h2>
+    <div id="chatMessages"></div>
+    <input type="text" id="chatInput" placeholder="Введите сообщение...">
+    <button id="sendChat">Отправить</button>
+  </div>
+
+  <div class="sse">
+    <h2>Обновления постов (SSE)</h2>
+    <div id="sseUpdates"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
